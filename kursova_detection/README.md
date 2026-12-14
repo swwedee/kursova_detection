@@ -58,8 +58,8 @@
 ### 2. Клонування репозиторію
 
 ```bash
-git clone https://github.com/[ім'я-користувача]/kursova_detection.git
-cd kursova_detection
+git clone https://github.com/swwedee/kursova_detection.git
+cd kursova_detection/kursova_detection
 ```
 
 ### 3. Віртуальне середовище та залежності
